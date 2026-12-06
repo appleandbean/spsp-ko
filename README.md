@@ -1,6 +1,6 @@
 # 열혈시대극 SPSP 한글판 — 휴대폰으로 같이 하기
 
-주소(게시 후): https://appleandbean.github.io/spsp-ko/
+주소: https://appleandbean.github.io/spsp-ko/
 
 쿄루칸(KYOLUCAM)의 「くにおくんの時代劇だよ全員集合！ リメイク ver0.982」(열혈시대극 SPSP) 한글판을 휴대폰 브라우저에서 돌립니다.
 **혼자 하기**도 되고, 휴대폰 한 대가 **방장(1P)**이 되어 친구들이 **QR이나 방 코드**로 2P~4P로 들어와 함께할 수도 있습니다. PC나 별도 서버 없이 휴대폰끼리 직접(P2P) 연결합니다.
