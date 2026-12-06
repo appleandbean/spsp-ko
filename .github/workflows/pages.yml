@@ -24,7 +24,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: wasm 풀기
-        run: find site -name '*.wasm.gz' -exec gunzip -kf {} \;
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          for gz in site/assets/*.wasm.gz; do gunzip -kf "$gz"; done
+          # 일꾼 묶음이 부르는 wasm 이 실제로 있는지 확인(없으면 게시하지 않음)
+          names=$(grep -ho '[A-Za-z0-9_-]*\.wasm' site/assets/worker-*.js | sort -u)
+          test -n "$names"
+          for n in $names; do test -s "site/assets/$n" || { echo "없음: $n"; exit 1; }; done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
